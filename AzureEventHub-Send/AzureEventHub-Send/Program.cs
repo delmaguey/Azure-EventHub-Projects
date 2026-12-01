@@ -1,7 +1,7 @@
 ﻿using Azure.Messaging.EventHubs.Producer;
 using AzureEventHub_Send;
 using System.Text;
-using Microsoft.Extensions.Configuration;
+    using Microsoft.Extensions.Configuration;
 
 
 IConfiguration configuration = new ConfigurationBuilder().AddUserSecrets<Program>().Build();
