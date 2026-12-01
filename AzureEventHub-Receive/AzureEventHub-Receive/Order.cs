@@ -8,9 +8,9 @@ namespace AzureEventHub_Receive
 {
     class Order
     {
-        public string OrderID { get; set; }
+        public string? OrderID { get; set; }
         public int Quantity { get; set; }
         public decimal UnitPrice { get; set; }
-        public string DiscountCategory { get; set; }
+        public string? DiscountCategory { get; set; }
     }
 }
